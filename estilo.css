@@ -1,0 +1,55 @@
+
+/* ESTILOS GENERALES */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f4ed;
+    color: #3e2723;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+
+.navbar {
+    background-color: #3e2723 !important;
+}
+
+/* CARRUSEL */
+
+.carousel img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* TÍTULOS */
+
+h1, h2, h4 {
+    color: #5d4037;
+}
+
+/* BOTONES */
+
+.btn-primary {
+    background-color: #795548;
+    border-color: #795548;
+}
+
+.btn-primary:hover {
+    background-color: #5d4037;
+    border-color: #5d4037;
+}
+
+/* IMÁGENES DE PRODUCTOS */
+
+.row img {
+    border-radius: 10px;
+}
+
+/* RESPONSIVIDAD */
+
+@media (max-width: 768px) {
+
+    .carousel img {
+        height: 230px;
+    }
+
+}
